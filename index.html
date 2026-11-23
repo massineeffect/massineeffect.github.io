@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Massine – e-Portfolio PPP</title>
+<style>
+  :root {
+    --bg: #f3f5f2;
+    --ink: #1c2420;
+    --muted: #5d6a63;
+    --accent: #2f6b4f;
+    --line: #d5dbd6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141a17;
+      --ink: #e8ede9;
+      --muted: #94a39a;
+      --accent: #6fbf97;
+      --line: #2c3631;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+  }
+  main { max-width: 34rem; width: 100%; }
+  h1 {
+    font-size: clamp(2.4rem, 9vw, 4rem);
+    line-height: 1.05;
+    margin: 0 0 1rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  p { color: var(--muted); font-size: 1.1rem; line-height: 1.6; margin: 0 0 2rem; }
+  .status {
+    display: inline-block;
+    border-left: 3px solid var(--accent);
+    padding-left: 0.8rem;
+    color: var(--ink);
+    font-size: 1rem;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Massine</h1>
+  <p>e-Portfolio de mon Projet Personnel et Professionnel.</p>
+  <span class="status">Contenu à venir</span>
+</main>
+</body>
+</html>

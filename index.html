@@ -1,62 +1,42 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Massine – e-Portfolio PPP</title>
-<style>
-  :root {
-    --bg: #f3f5f2;
-    --ink: #1c2420;
-    --muted: #5d6a63;
-    --accent: #2f6b4f;
-    --line: #d5dbd6;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #141a17;
-      --ink: #e8ede9;
-      --muted: #94a39a;
-      --accent: #6fbf97;
-      --line: #2c3631;
-    }
-  }
-  * { box-sizing: border-box; }
-  html, body { height: 100%; margin: 0; }
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: Georgia, "Times New Roman", serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 2rem 1.5rem;
-  }
-  main { max-width: 34rem; width: 100%; }
-  h1 {
-    font-size: clamp(2.4rem, 9vw, 4rem);
-    line-height: 1.05;
-    margin: 0 0 1rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-  p { color: var(--muted); font-size: 1.1rem; line-height: 1.6; margin: 0 0 2rem; }
-  .status {
-    display: inline-block;
-    border-left: 3px solid var(--accent);
-    padding-left: 0.8rem;
-    color: var(--ink);
-    font-size: 1rem;
-  }
-  a { color: var(--accent); }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-</style>
-</head>
-<body>
-<main>
-  <h1>Massine</h1>
-  <p>e-Portfolio de mon Projet Personnel et Professionnel.</p>
-  <span class="status">Contenu à venir</span>
-</main>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Massine Boulanouar | e-Portfolio</title><style>
+:root{--bg:#0b0f14;--panel:#121922;--line:#223041;--ink:#e6edf3;--mut:#8b9cb0;--up:#3fd68c;--down:#ff6b6b;--amb:#ffb454}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.mono,h2,.tag,nav,.tick{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+a{color:var(--amb)}
+nav{position:sticky;top:0;z-index:5;background:#0b0f14ee;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 18px;padding:10px 20px;font-size:13px}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--amb)}nav b{color:var(--up);margin-right:auto}
+main{max-width:1000px;margin:auto;padding:0 20px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.08;margin:.2em 0}
+h2{color:var(--amb);font-size:1rem;text-transform:uppercase;letter-spacing:.12em;margin:0 0 20px}
+h3{margin:0 0 6px;font-size:1.05rem}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px}
+.mut{color:var(--mut)}.up{color:var(--up)}.down{color:var(--down)}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:1px 9px;margin:3px 4px 0 0;font-size:12px;color:var(--mut)}
+.btn{display:inline-block;border:1px solid var(--amb);border-radius:6px;padding:8px 16px;margin:6px 8px 0 0;text-decoration:none}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:2px 8px;text-align:right}th{color:var(--mut);font-weight:400}
+.path{counter-reset:s;list-style:none;padding:0}.path li{border-left:2px solid var(--up);padding:0 0 18px 18px}
+footer{padding:30px 20px;text-align:center;color:var(--mut);font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+</style></head><body><nav><b>MB:~$</b><a href="#about">about</a><a href="#studies">studies</a><a href="#projects">projects</a><a href="#ppp">career project</a><a href="#mobility">mobility</a><a href="#life">life</a><a href="#contact">contact</a></nav><main><section id="home" class="hero"><div>
+<div class="mono up">career &amp; management e-portfolio</div>
+<h1>Massine<br>Boulanouar</h1>
+<p>Engineering student in networks at ENSEEIHT, Toulouse, working toward a career as a <b>quantitative developer</b>: the person who turns mathematical models into fast, reliable software.</p>
+<a class="btn" href="#ppp">Career project</a><a class="btn" href="CV_Massine_Boulanouar_EN.pdf">CV (PDF)</a></div>
+<div class="card mono" aria-hidden="true"><div class="mut">toy order book (simulated data)</div><table><thead><tr><th>bid qty</th><th>price</th><th>ask qty</th></tr></thead><tbody id="book"></tbody></table></div></section><section id="about"><h2>About</h2><p>I studied mathematics and physics in preparatory classes in Agadir, then moved to Toulouse to join ENSEEIHT. Networks taught me how data travels; quantitative finance is where I want to use it, with mathematics and code.</p>
+<p class="card"><span class="mono up">my career persona</span><br>As a future engineer aiming at quantitative development, I need hands-on experience with performance-critical systems and real market data, because my courses give me the foundations but not yet the practice of the job.</p></section><section id="studies"><h2>Studies & skills</h2><div class="grid"><div class="card"><h3>2025 – now · ENSEEIHT (Toulouse INP)</h3><div class="mut">Engineering degree in digital sciences, 2nd year, networks track. LANs, Internet protocols, systems programming, databases, algorithms, applied mathematics and signal processing.</div></div><div class="card"><h3>2023 – 2025 · CPGE Reda Slaoui, Agadir</h3><div class="mut">Preparatory classes, MP (mathematics and physics). Ranked first of the MP stream (CCP ranking).</div></div></div><br><div class="grid"><div class="card"><h3>Programming</h3><div class="mut"></div><span class="tag">Python</span><span class="tag">C</span><span class="tag">Java</span><span class="tag">Ada</span><span class="tag">MATLAB</span><span class="tag">SQL</span></div><div class="card"><h3>Networks & tools</h3><div class="mut"></div><span class="tag">LAN</span><span class="tag">TCP/IP</span><span class="tag">UDP</span><span class="tag">Linux shell</span><span class="tag">Git</span><span class="tag">MariaDB</span></div><div class="card"><h3>Mathematics</h3><div class="mut"></div><span class="tag">Analysis</span><span class="tag">Linear algebra</span><span class="tag">Probability & statistics</span><span class="tag">Numerical analysis</span></div></div></section><section id="projects"><h2>Projects & experience</h2><div class="grid"><div class="card"><h3>Order books from UDP market data <span class="up">· in progress</span></h3><div class="mut">Receiving and processing UDP frames to build limit order books: where networking meets finance.</div><span class="tag">C++</span><span class="tag">UDP</span><span class="tag">finance</span></div><div class="card"><h3>Signal denoising with wavelets</h3><div class="mut">Applying wavelet theory to reduce the noise in a signal.</div><span class="tag">signal processing</span><span class="tag">mathematics</span></div><div class="card"><h3>Multiplication tables trainer</h3><div class="mut">A small revision tool for beginners.</div><span class="tag">education</span></div><div class="card"><h3>Internship, 1st year · import-export company</h3><div class="mut">Designed and built a tool to manage employee data.</div><span class="tag">internship</span></div></div></section><section id="ppp"><h2>PPP career project</h2><p><b>Target job:</b> quantitative developer.</p>
+<h3>My path</h3><ul class="path">
+<li><b>2026–2027</b><br><span class="mut">Finish the order book project. Find a second-year internship in C++, systems or network programming.</span></li>
+<li><b>Early 2027</b><br><span class="mut">Apply to a TBS Education Mastère Spécialisé (double degree) to add finance to my engineering profile.</span></li>
+<li><b>2027–2028</b><br><span class="mut">Final year on a work-study contract (alternance), ideally close to finance or low-latency systems.</span></li>
+<li><b>After graduation</b><br><span class="mut">Junior quantitative developer.</span></li></ul>
+<h3>Design thinking</h3><div class="grid"><div class="card"><h3>1 · Empathize & define</h3><div class="mut">What the job asks for: programming, mathematics, systems and finance. My biggest gap today is finance.</div></div><div class="card"><h3>2 · Ideate</h3><div class="mut">Three directions: quantitative development, network and systems software, cybersecurity and cloud.</div></div><div class="card"><h3>3 · Prototype</h3><div class="mut">The order book project: a low-cost way to try the job before committing to it.</div></div><div class="card"><h3>4 · Test</h3><div class="mut">Next: interviews with professionals, an internship and applications, then adjust the plan.</div></div></div><br><h3>Documents</h3><div class="grid"><div class="card"><h3>CV</h3><div class="mut"><a href="CV_Massine_Boulanouar_EN.pdf">English version</a></div></div><div class="card"><h3>Cover letters</h3><div class="mut">Coming soon.</div></div><div class="card"><h3>Professional interviews</h3><div class="mut">Coming soon.</div></div><div class="card"><h3>Target job ad</h3><div class="mut">Being selected.</div></div><div class="card"><h3>Jury presentation</h3><div class="mut">Coming soon.</div></div><div class="card"><h3>Internship reports</h3><div class="mut">Not published yet.</div></div></div></section><section id="mobility"><h2>International mobility & languages</h2><p>My engineering degree is itself an international mobility: I moved from Morocco to study in France. I have also been to Spain.</p><div class="grid"><div class="card"><h3>Arabic · French</h3><div class="mut">Spoken</div></div><div class="card"><h3>English</h3><div class="mut">C1</div></div><div class="card"><h3>Chinese</h3><div class="mut">A2</div></div><div class="card"><h3>Spanish</h3><div class="mut">Basics</div></div></div></section><section id="life"><h2>Beyond the classroom</h2><div class="grid"><div class="card"><h3>Sport</h3><div class="mut">Football and weight training.</div></div><div class="card"><h3>Also</h3><div class="mut">Programming and reading.</div></div></div></section><section id="contact"><h2>Contact</h2><p><a href="mailto:massineboulanouar@gmail.com">massineboulanouar@gmail.com</a><br><a href="https://www.linkedin.com/in/massine-boulanouar">LinkedIn</a> · <a href="https://github.com/massineeffect">GitHub</a></p></section></main><footer>© Massine Boulanouar · HTML, CSS &amp; JavaScript</footer><script>
+const b=document.getElementById('book');
+function r(n){return Math.floor(Math.random()*n)}
+function draw(){let m=100+r(5)/20,h='';for(let i=4;i>0;i--)h+=`<tr><td></td><td class="down">${(m+i*.05).toFixed(2)}</td><td class="down">${10+r(490)}</td></tr>`;
+for(let i=1;i<5;i++)h+=`<tr><td class="up">${10+r(490)}</td><td class="up">${(m-i*.05).toFixed(2)}</td><td></td></tr>`;b.innerHTML=h}
+draw();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(draw,1200);
+</script></body></html>
